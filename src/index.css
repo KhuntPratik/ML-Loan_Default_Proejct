@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #0ea5e9;
+  --primary-dark: #0284c7;
+  --bg-slate: #020617;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100 antialiased min-h-screen selection:bg-sky-500/30;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Premium Mesh Gradient Background */
+.mesh-gradient {
+  background-color: #020617;
+  background-image:
+    radial-gradient(at 0% 0%, hsla(213, 94%, 19%, 1) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, hsla(199, 89%, 48%, 0.3) 0px, transparent 50%),
+    radial-gradient(at 100% 100%, hsla(213, 94%, 19%, 1) 0px, transparent 50%),
+    radial-gradient(at 0% 100%, hsla(199, 89%, 48%, 0.3) 0px, transparent 50%);
+}
+
+.glass-card {
+  @apply bg-white/5 backdrop-blur-xl border border-white/10 rounded-[2.5rem] shadow-2xl;
+}
+
+.input-field {
+  @apply w-full py-3.5 bg-slate-900/40 border border-slate-800 rounded-2xl focus:outline-none focus:ring-2 focus:ring-sky-500/40 focus:border-sky-500/50 transition-all placeholder:text-slate-600 text-slate-200;
+}
+
+.label-text {
+  @apply text-sm font-semibold text-slate-400 ml-1 mb-2 block;
+}
+
+.btn-primary {
+  @apply relative overflow-hidden px-8 py-4 bg-sky-600 hover:bg-sky-500 text-white font-bold rounded-2xl transition-all duration-300 shadow-lg shadow-sky-600/25 active:scale-[0.98] hover:shadow-sky-500/40;
+}
+
+.alert-success {
+  @apply bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 p-6 rounded-3xl flex items-center gap-4;
+}
+
+.alert-error {
+  @apply bg-rose-500/10 border border-rose-500/20 text-rose-400 p-6 rounded-3xl flex items-center gap-4;
+}
+
+/* Animations */
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
